@@ -1,7 +1,4 @@
 ﻿using Newtonsoft.Json;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace PexelsDotNetSDK.Models
 {
@@ -9,7 +6,7 @@ namespace PexelsDotNetSDK.Models
     {
 
         [JsonProperty("id")]
-        public int id { get; set; }
+        public long id { get; set; }
 
         [JsonProperty("name")]
         public string name { get; set; }

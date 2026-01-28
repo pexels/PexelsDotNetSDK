@@ -11,7 +11,7 @@ namespace PexelsDotNetSDK.Models
         public string type { get; set; }
 
         [JsonProperty("id")]
-        public int id { get; set; }
+        public long id { get; set; }
 
         [JsonProperty("width")]
         public int width { get; set; }

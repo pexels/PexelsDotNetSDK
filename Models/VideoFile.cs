@@ -9,7 +9,7 @@ namespace PexelsDotNetSDK.Models
     {
 
         [JsonProperty("id")]
-        public int id { get; set; }
+        public long id { get; set; }
 
         [JsonProperty("quality")]
         public string quality { get; set; }
