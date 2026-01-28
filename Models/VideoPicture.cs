@@ -8,7 +8,7 @@ namespace PexelsDotNetSDK.Models
     public class VideoPicture
     {
         [JsonProperty("id")]
-        public int id { get; set; }
+        public long id { get; set; }
 
         [JsonProperty("picture")]
         public string picture { get; set; }
