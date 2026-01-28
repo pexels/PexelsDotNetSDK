@@ -2,16 +2,15 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <PackageId>PexelsDotNetSDK</PackageId>
-    <Description>A .NET Core wrapper for the Pexels.com API.
-</Description>
+    <PackageId>Saad.PexelsDotNetSDK</PackageId>
+    <Description>A .NET Core wrapper for the Pexels.com API.</Description>
     <Company>Pexels</Company>
-    <Authors>Simon Gough</Authors>
+    <Authors>Saad Shaikh</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <Version>1.0.11</Version>
+    <Version>1.0.12</Version>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-    <PackageProjectUrl>https://github.com/pexels/PexelsDotNetSDK</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/pexels/PexelsDotNetSDK</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/heysaad/PexelsDotNetSDK</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/heysaad/PexelsDotNetSDK</RepositoryUrl>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <RepositoryType></RepositoryType>
